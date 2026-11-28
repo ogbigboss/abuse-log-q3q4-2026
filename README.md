@@ -70,7 +70,21 @@ Note: All dates (so far) are in 2026 and generally refer to activities in the ET
 | 10/31 |                   |                                                          |                                    |                         |
 | 11/1  |                   |                                                          |                                    |                         |
 | 11/2  |                   |                                                          |                                    |                         |
-
+|  (see point #6 in notes) | | | | |
+| 11/14 |                   |                                                     | ☑️                                 |                         |
+| 11/15 |                   |                                                          |                                    |                         |
+| 11/16 |                   |                                                          |                                    |                         |
+| 11/17 |                   |                                                          |                                    |                         |
+| 11/18 |                   |                                                          |                                    |                         |
+| 11/19 |                   |                                                          |                                    |                         |
+| 11/20 |                   |                                                          |                                    |                         |
+| 11/21 |                   |                                                          |                                    |                         |
+| 11/22 |                   |                                                          |                                    |                         |
+| 11/23 |                   |                                                          |                                    |                         |
+| 11/24 |                   |                                                          |                                    |                         |
+| 11/25 |                   |                                                          |                                    |                         |
+| 11/26 | ☑️                |                                                          |                                    |                         |
+| 11/27 | ☑️                |                                                          |                                    |                         |
 
 ### Notes:
 
@@ -79,6 +93,7 @@ Note: All dates (so far) are in 2026 and generally refer to activities in the ET
 3. Google AI suggests that [yes, itching powder in the vents](https://www.dropbox.com/scl/fi/tphhs7644cwyqhhp89ce3/Screenshot-2026-09-06-at-13.57.01.png?rlkey=qxhfnaqqyc36axb8cqffcqyup&dl=0) would be picked up by hair follicles moreso than other parts of the skin. This coudl explain why my parents are safer than I, but I've also never felt the "dry scalp" itch when I'm around them, or outside of this house.
 4. This abuse log does **NOT** contain data or info towards the potential elder abuse inflicted onto my parents by my abusers to which they are reforming royalty to avoid justice, please see separate essay on my abuser's reformation of royalty here: https://www.dropbox.com/scl/fi/bubq0dupt7hehnql3pz2w/2026-10-01-16-00-A-Society-of-Laws-and-Not-Lawyers.pdf?rlkey=kf0b1vhvfduu5ee3he02owivd&dl=0
 5. Starting somewhere in early October of '26, I started taking more marijuana edibles than I usually do before going to sleep. This has resulted in making the "dream speaker" far less noticeable, to my liking, though in the name of science - which requires _all_ data to be reviewable, implying data is never deleted even after results are found for the sake of further peer review, and a lack of that could be fraudulent concealment for some of yous but not me as I'm not the one doing medically unethical research - I figure I should include that tidbit here as the edibles may be manufacturing false negatives.
+6. I fell out of diligence in recording instances of abuse after 11/2. The period of time between 11/2 - 11/14 featured minimal instances of the "dream speaker", but sporadic and spread apart, and nothing else to a dramatic enough extent such to record. I'll try and regain the diligence I held with this record from here on forward. Also please note that at times I record instances to a separate text edit file temporarily on my computer to post later as sometimes I don't want to create a distraction (for instance, I typed this on the 14th but will wait until later to post) and sometimes I want to withhold the exact time of abuse for reasons of protecting the innocent.
 
 ### Updates:
 
