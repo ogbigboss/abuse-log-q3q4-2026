@@ -85,7 +85,7 @@ Note: All dates (so far) are in 2026 and generally refer to activities in the ET
 | 11/25 |                   |                                                          |                                    |                         |
 | 11/26 | ☑️                |                                                          |                                    |                         |
 | 11/27 | ☑️                |                                                          |                                    |                         |
-|  (see point #7 in notes) |                  |                                                          |                                    |                         |
+|  (see point #7 in notes) |                  |                                                          |                                    |                        |
 | 12/17 | ☑️                |                                                          |                                    |                         |
 | 12/18 | ☑️                |                                                          |                                    |                         |
 | 12/19 | ☑️                |                                                          | ☑️                                 |                         |
