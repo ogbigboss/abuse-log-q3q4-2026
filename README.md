@@ -91,6 +91,8 @@ Note: All dates (so far) are in 2026 and generally refer to activities in the ET
 | 12/19 | ☑️                |                                                          | ☑️                                 |                         |
 | 12/20 | ☑️                |                                                          | ☑️                                 |                         |
 | 12/21 |                   |                                                          | ☑️                                 |                         |
+| 12/22 |                   |                                                          | ☑️                                 |                         |
+| 12/23 |                   |                                                          |                                    |                         |
 
 ### Notes:
 
